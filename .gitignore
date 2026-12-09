@@ -1,0 +1,15 @@
+/target/
+/.idea/
+/.vscode/
+*.iml
+*.class
+.DS_Store
+Thumbs.db
+
+# Local secrets and private keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
